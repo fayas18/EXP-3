@@ -47,7 +47,9 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="934" height="1552" alt="direct switch" src="https://github.com/user-attachments/assets/1f8af629-e683-4ac8-b606-84a0911fe95c" />
+
+<img width="1552" height="934" alt="direct switch" src="https://github.com/user-attachments/assets/fadbe93f-a43d-42dc-a93e-7ed8f5abd518" />
+
 
 
 
@@ -68,7 +70,9 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="690" height="1599" alt="cross switch" src="https://github.com/user-attachments/assets/6ee1ef8c-d9d5-40e8-8878-f628ed48724a" />
+
+<img width="1599" height="690" alt="cross switch" src="https://github.com/user-attachments/assets/a43047a5-787c-49f3-b3f2-6a3d399ee9c4" />
+
 
 
 
